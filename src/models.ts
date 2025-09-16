@@ -1,4 +1,4 @@
-import { ollama as ollamaProvider } from 'ai-sdk-ollama'
+import { ollama } from 'ollama-ai-provider-v2'
 import { createOpenAI } from '@ai-sdk/openai'
 import { createAnthropic } from '@ai-sdk/anthropic'
 import { createXai } from '@ai-sdk/xai'
@@ -16,10 +16,10 @@ const xai = createXai({
 })
 
 // Local models
-export const qwen3 = ollamaProvider('qwen3:latest')
-export const llama3_1 = ollamaProvider('llama3.1:latest')
-export const deepseek_r1 = ollamaProvider('deepseek-r1:7b')
-export const gptOss = ollamaProvider('gpt-oss:latest')
+export const qwen3 = ollama('qwen3:latest')
+export const llama3_1 = ollama('llama3.1:latest')
+export const deepseek_r1 = ollama('deepseek-r1:7b')
+export const gptOss = ollama('gpt-oss:latest')
 
 // Production models
 export const gpt4o = openai('gpt-4o')
